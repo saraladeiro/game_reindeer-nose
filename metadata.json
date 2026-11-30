@@ -1,6 +1,8 @@
 {
-  "name": "Nariz da Rena",
+  "name": "Jogo - Nariz da Rena",
   "description": "Jogo de Natal de olhos vendados em que tentas colar o nariz vermelho no sítio certo de uma rena numa cartolina.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
