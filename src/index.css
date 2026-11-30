@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Chewy", cursive, system-ui, sans-serif;
+    --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #ebf6ec;
+    color: #241d15;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.015em;
+}
+
+.craft-bg {
+  background-color: #ebf6ec;
+  background-image:
+    radial-gradient(rgba(38, 92, 54, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(38, 92, 54, 0.035) 1px, #ebf6ec 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.cardboard-surface {
+  background-color: #fff6d6;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 252, 240, 0.55) 0%,
+    rgba(247, 231, 179, 0.32) 100%
+  );
+  box-shadow:
+    0 14px 30px -10px rgba(45, 58, 42, 0.18),
+    0 4px 10px -2px rgba(45, 58, 42, 0.08),
+    inset 0 0 0 2px rgba(214, 192, 132, 0.55);
+}
+
+@keyframes nose-bounce {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+  55% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.22);
+  }
+  78% {
+    transform: translate(-50%, -50%) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes blindfold-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-18%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+@keyframes blindfold-lift {
+  0% {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-22%);
+  }
+}
+
+.animate-nose-bounce {
+  animation: nose-bounce 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-blindfold-drop {
+  animation: blindfold-drop 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-blindfold-lift {
+  animation: blindfold-lift 340ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-nose-bounce,
+  .animate-blindfold-drop,
+  .animate-blindfold-lift {
+    animation: none !important;
+  }
+}
