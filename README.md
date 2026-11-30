@@ -2,6 +2,8 @@
 
 Versão digital do clássico jogo de Natal em que, de olhos vendados, se tenta colar o nariz vermelho no sítio certo de uma rena desenhada numa cartolina. Pensado para famílias, turmas e grupos de amigos a partir dos 4 anos.
 
+Jogar online: [https://game-reindeer-nose.vercel.app/](https://game-reindeer-nose.vercel.app/)
+
 ## Como jogar
 
 1. **Início**: Adiciona entre 1 e 10 jogadores (os nomes ficam guardados no navegador para a visita seguinte) e carrega em **Começar**.
